@@ -1,0 +1,5 @@
+SM_WH_Building: 8164 verts, 5288 faces, 16 mats, 9 UCX
+SM_WH_Trailer: 2312 verts, 1424 faces, 9 mats, 5 UCX
+SM_WH_DockDoor: 256 verts, 192 faces, 4 mats, 1 UCX
+SM_WH_Props: 14164 verts, 10102 faces, 16 mats, 35 UCX
+racks 72, lights 35
