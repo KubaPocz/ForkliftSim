@@ -1,0 +1,18 @@
+SM_Rack size 1.14 x 2.45 x 7.01 m, 10 sockets, 24 UCX boxes
+  SOCKET_Slot1A at (-0.000, -0.490, 0.000)
+  SOCKET_Slot1B at (-0.000, 0.490, 0.000)
+  SOCKET_Slot2A at (-0.000, -0.490, 1.868)
+  SOCKET_Slot2B at (-0.000, 0.490, 1.868)
+  SOCKET_Slot3A at (-0.000, -0.490, 3.078)
+  SOCKET_Slot3B at (-0.000, 0.490, 3.078)
+  SOCKET_Slot4A at (-0.000, -0.490, 4.288)
+  SOCKET_Slot4B at (-0.000, 0.490, 4.288)
+  SOCKET_Slot5A at (-0.000, -0.490, 5.497)
+  SOCKET_Slot5B at (-0.000, 0.490, 5.497)
+SM_Forklift_WheelRL centre (-0.646, 0.433, 0.165) m in Blender, UE y is flipped
+SM_Forklift_WheelRR centre (-0.646, -0.433, 0.165) m in Blender, UE y is flipped
+SM_Forklift_Body x -0.927..0.859  y -0.508..0.508  z 0.000..1.475
+SM_Forklift_MastOuter x 0.768..0.875  y -0.299..0.299  z 0.162..2.956
+SM_Forklift_MastInner x 0.868..0.934  y -0.219..0.219  z 0.081..2.869
+SM_Forklift_Forks x 0.919..2.096  y -0.308..0.308  z 0.020..0.596
+36 pallets, footprint 1.256 x 0.880 m (X = fork direction)
