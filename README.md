@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Symulator wózka widłowego w magazynie</b> · Unreal Engine 5.8 · Windows
+  <b>Symulator wózka widłowego w magazynie</b>
 </p>
 
 <p align="center">
@@ -12,30 +12,32 @@
 
 ---
 
-![Menu główne](Docs/screenshot_menu.jpg)
+![ForkliftSim](Docs/screenshot_menu.jpg)
 
 ## O grze
 
-**ForkliftSim** to gra, w której jako operator wózka widłowego realizujesz zlecenia w dużym magazynie.
+**ForkliftSim** to symulator pracy operatora wózka widłowego. Zaczynasz zmianę w dużej hali magazynowej, wsiadasz za kierownicę i dostajesz zlecenie: trzeba załadować ciężarówkę czekającą przy bramie dokowej.
 
-Każda zmiana to zlecenie na **10 palet**:
-- palety do przewiezienia są podświetlone na regałach;
-- trzeba je zdjąć wózkiem i zawieźć na strefę załadunku przy bramie;
-- stamtąd trafiają do naczepy ciężarówki.
+W hali stoją **72 regały** wypełnione paletami z najróżniejszym towarem: kartonami, workami, beczkami, butlami i bloczkami. Palety ze zlecenia są podświetlone. Trzeba je odnaleźć, ostrożnie zdjąć z regału i dowieźć na strefę załadunku. Stamtąd trafiają do naczepy, która zapełnia się od samego końca, jak przy prawdziwym załadunku.
 
-Wózek ma skrętną tylną oś, wysuwany dwustopniowy maszt i kamerę wideł, więc trafienie w otwory palety wymaga trochę wprawy.
+Zlecenie obejmuje **10 palet**. Na ekranie widzisz, ile palet zostało i ile trwa zmiana, więc możesz próbować pobić swój czas.
 
-## Jak zagrać
+## Wózek
 
-1. Pobierz `ForkliftSim-v1.0-Win64.zip` z zakładki [Releases](https://github.com/KubaPocz/ForkliftSim/releases/latest).
-2. Rozpakuj archiwum i uruchom `ForkliftSim\ForkliftSim.exe`.
+Wózek prowadzi się jak prawdziwy:
+- **skręca tylną osią**, więc trzeba wyczuć, jak zarzuca tyłem przy manewrach między regałami;
+- ma **dwustopniowy maszt**, który wysuwa się przy podnoszeniu palet na wyższe poziomy;
+- **kamera wideł** w rogu ekranu pokazuje widok z wideł, co pomaga trafić w otwory palety na górnych półkach;
+- widły i maszt mają kolizje, więc źle wycelowane widły zahaczą o paletę albo regał;
+- cięższe ładunki trzeba wieźć z wyczuciem.
 
-Jeśli gra się nie uruchamia, zainstaluj [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+## Jak grać
 
-**Wymagania:**
-- Windows 10/11 64-bit;
-- karta graficzna z DirectX 12;
-- ok. 700 MB miejsca na dysku.
+1. Podjedź do podświetlonej palety i ustaw widły na wysokości jej otworów.
+2. Wsuń widły pod paletę i podnieś ją.
+3. Zawieź ją na **żółtą, kreskowaną strefę** przy bramie załadunkowej i opuść.
+4. Paleta sama trafi do naczepy. Jedź po następną.
+5. Po dostarczeniu wszystkich 10 palet zlecenie jest wykonane.
 
 ### Sterowanie
 
@@ -43,82 +45,36 @@ Jeśli gra się nie uruchamia, zainstaluj [Microsoft Visual C++ Redistributable 
 |---|---|
 | **W / S** | jazda do przodu / do tyłu |
 | **A / D** | skręt |
-| **LPM** | podnoszenie wideł |
-| **PPM** | opuszczanie wideł |
+| **Lewy przycisk myszy** | podnoszenie wideł |
+| **Prawy przycisk myszy** | opuszczanie wideł |
 | **Mysz** | rozglądanie się |
 | **ESC** | pauza |
 
-### Rozgrywka krok po kroku
+## Klimat
 
-1. Podjedź do podświetlonej palety. Kamera wideł w rogu ekranu pomaga ustawić widły na wysokości otworów.
-2. Wsuń widły pod paletę i podnieś ją (LPM).
-3. Zawieź paletę na **żółtą, kreskowaną strefę** przy bramie i opuść ją (PPM).
-4. Paleta sama przesunie się do naczepy. Naczepa zapełnia się od najgłębszego miejsca.
-5. Po 10 paletach zlecenie jest wykonane. HUD pokazuje postęp i czas.
+Magazyn żyje:
+- słychać szum elektrycznego silnika, który narasta z prędkością;
+- słychać pracę hydrauliki wideł;
+- przy jeździe tyłem włącza się sygnał cofania;
+- palety głucho stukają przy odkładaniu.
 
-## Co jest w grze
+Obok regałów jest strefa pakowania z owijarką, stoły pakowe, biuro i dok z naczepą. W tle gra muzyka.
 
-| | |
-|---|---|
-| **Magazyn** | hala z 72 regałami w 6 rzędach, brama dokowa z naczepą, strefa pakowania, biuro, oświetlenie hali |
-| **Palety** | 36 rodzajów ładunku (kartony, worki, beczki, butle, bloczki…), losowanych przy każdej grze |
-| **Wózek** | własny model z Blendera, skrętna tylna oś, dwustopniowy maszt, kolizje wideł i masztu |
-| **Dźwięk** | silnik elektryczny zależny od prędkości, pompa hydrauliki, sygnał cofania, odgłosy palet, muzyka |
-| **Interfejs** | menu główne z widokiem na magazyn, HUD zlecenia, pauza, ekran powitalny i ikona gry |
+## Instalacja
 
-## Dla twórców
+1. Pobierz `ForkliftSim-v1.0-Win64.zip` z zakładki [Releases](https://github.com/KubaPocz/ForkliftSim/releases/latest).
+2. Rozpakuj archiwum w dowolnym miejscu.
+3. Uruchom `ForkliftSim.exe`.
 
-Projekt jest zrobiony **wyłącznie w Blueprintach** (bez C++). Modele powstały w Blenderze.
+Jeśli gra się nie uruchamia, zainstaluj [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-### Wymagania
+**Wymagania:**
+- Windows 10/11 64-bit;
+- karta graficzna z DirectX 12;
+- około 700 MB wolnego miejsca.
 
-- **Unreal Engine 5.8**
-- **Blender**, jeśli chcesz edytować modele
-- **Python 3 z Pillow**, do skryptów logo i ikony
+---
 
-### Struktura repozytorium
-
-```
-ForkliftSim/                 projekt Unreal Engine (ForkliftSim.uproject)
-├── Config/                  ustawienia projektu i pakowania
-├── Content/
-│   ├── Blueprints/          wózek, paleta, regał, strefa załadunku, GameMode
-│   ├── Input/               Enhanced Input (IMC_Forklift, akcje)
-│   ├── Maps/                MainMenu, Warehouse
-│   ├── Meshes/              wózek, regały, palety, wyposażenie magazynu
-│   ├── Audio/               dźwięki i muzyka
-│   ├── UI/                  menu główne, HUD, pauza, logo
-│   └── Splash/              ekran powitalny
-└── SourceArt/               pliki źródłowe
-    ├── *.blend              modele wózka, palet i magazynu
-    ├── Export/              eksporty FBX
-    ├── Audio/               źródła dźwięków (+ skrypty)
-    ├── Logo/                logo, emblemat, podgląd splasha
-    ├── make_logo.py         generuje logo, ikonę .ico i splash
-    ├── apply_icon.py        wstawia ikonę do spakowanego .exe
-    └── prepare_models.py    przygotowanie modeli przed eksportem
-Docs/                        grafiki do README
-```
-
-### Budowanie gry
-
-1. Otwórz `ForkliftSim/ForkliftSim.uproject` w Unreal Engine 5.8.
-2. Wybierz **Platforms → Windows → Package Project**. Możesz też spakować grę z wiersza poleceń:
-
-   ```powershell
-   & "<UE_5.8>\Engine\Build\BatchFiles\RunUAT.bat" BuildCookRun -project="<repo>\ForkliftSim\ForkliftSim.uproject" -noP4 -platform=Win64 -clientconfig=Shipping -build -cook -stage -pak -prereqs -archive -archivedirectory="<repo>\Build" -unattended
-   ```
-
-3. Po spakowaniu wstaw ikonę gry do pliku wykonywalnego. Projekt bez C++ używa standardowego `.exe` Unreala, więc trzeba to robić po każdym buildzie:
-
-   ```powershell
-   python ForkliftSim\SourceArt\apply_icon.py
-   ```
-
-Gotowa gra znajduje się w `Build/Windows/`.
-
-## Autorzy i licencje
-
-- Gra, modele 3D i grafika: **Kuba** ([KubaPocz](https://github.com/KubaPocz)).
-- Dźwięki: częściowo generowane proceduralnie, częściowo z [Freesound](https://freesound.org) na licencji **CC0**. Lista źródeł jest w [`SourceArt/Audio/freesound/SOURCES.md`](ForkliftSim/SourceArt/Audio/freesound/SOURCES.md).
-- Zbudowano na Unreal® Engine. Unreal® jest znakiem towarowym Epic Games, Inc.
+<p align="center">
+  Autor: <a href="https://github.com/KubaPocz">KubaPocz</a> · Zrobione w Unreal Engine 5.8 · Dźwięki częściowo z <a href="https://freesound.org">Freesound</a> (CC0)
+</p>
