@@ -80,7 +80,8 @@ Intermediate/
 Binaries/
 Saved/
 DerivedDataCache/
-Build/
+/Build/
+ForkliftSim/Build/Windows/FileOpenOrder/
 =======
 >>>>>>> 7ca9bb6c09f1ac3e60a4cbfa6dbd3fb6c15aea84
 
@@ -88,4 +89,5 @@ Build/
 *.blend1
 
 # Packaged game builds
-Build/
+/Build/
+ForkliftSim/Build/Windows/FileOpenOrder/
