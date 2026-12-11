@@ -83,3 +83,9 @@ DerivedDataCache/
 Build/
 =======
 >>>>>>> 7ca9bb6c09f1ac3e60a4cbfa6dbd3fb6c15aea84
+
+# Blender backup files
+*.blend1
+
+# Packaged game builds
+Build/
